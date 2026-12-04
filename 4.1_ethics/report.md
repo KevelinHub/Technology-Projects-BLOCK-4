@@ -89,8 +89,8 @@ Address:
 ## 6) Recommendation (4–6 bullets)
 Each bullet should name the issue and the action, with brief justification.
 
-- R1 — Regular Audits: Check the system regularly to identify potential bias and unfair outcome
-- R1 — Regular Audits: Check the system regularly to identify potential bias and unfair outcome
+- R1 — Regular Audits: Check the system regularly to identify potential bias and unfair outcome.
+- R2 — Human Review: Ensure final hiring decisions involve a human reviewer rather than relying completely on AI.
 - R3 — Transparency: Explain clearly to applicants how AI is being used in the recruitment process.
 - R4 — Better Training Data: Use diverse and up-to-date datasets to reduce bias.
 
