@@ -1,16 +1,14 @@
 # Group Report — Industry Case Analysis
 
-> Fill in every section. Be precise, cite where relevant, and keep it concise.
-
 ## 0) Group & Roles
 - Group members: `Julius`, `Kevelin`, `Abdul`
 - Roles (first half → second half):  
-  - Research Lead: `Julius` → `Name`  
-  - Discussion Lead: `Kevelin` → `Name`  
-  - Scribe & Synthesiser: `Abdul` → `Name`
+  - Research Lead: `Julius`  
+  - Discussion Lead: `Kevelin`  
+  - Scribe & Synthesiser: `Abdul`
 
 ## 1) Case Summary (≤150 words)
-- **Case title:** `AI Hiring System & Indirect Discrimination`
+- **Case title:** 1. `AI Hiring System & Indirect Discrimination`
 - **One-sentence summary: A company uses an AI system to help choose job candidates, but concerns have been raised that the system may unfairly disadvantage some groups of people.
 - 
 - **Key context & facts (bullet points):**
